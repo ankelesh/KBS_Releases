@@ -6,6 +6,15 @@ Project KBS is a turn-based tactical combat game inspired by Disciples II. Its f
 
 This is an early demo focused purely on tactical combat.
 
+## Screenshots
+
+| | |
+|:-:|:-:|
+| ![Screenshot 1](screenshots/01.jpg) | ![Screenshot 2](screenshots/02.jpg) |
+| ![Screenshot 3](screenshots/03.jpg) | ![Screenshot 4](screenshots/04.jpg) |
+| ![Screenshot 5](screenshots/05.jpg) | ![Screenshot 6](screenshots/06.jpg) |
+| ![Screenshot 7](screenshots/07.jpg) | ![Screenshot 8](screenshots/08.jpg) |
+
 ## In this demo
 
 Five factions, each with a reduced roster of 4 unit types and its signature mechanics:
